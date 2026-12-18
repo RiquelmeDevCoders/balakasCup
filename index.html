@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Balaka's Cup — Torneio de Futevôlei | Belém Beach, Recife</title>
+  <meta name="description" content="Balaka's Cup: torneio de futevôlei na Belém Beach, Zona Norte do Recife. 05, 06 e 07 de março. Garanta sua vaga pelo WhatsApp.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://balakascup.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Balaka's Cup — Torneio de Futevôlei">
+  <meta property="og:description" content="05, 06 e 07 de março na Belém Beach, Recife. Inscrições abertas pelo WhatsApp.">
+  <meta property="og:image" content="https://balakascup.vercel.app/assets/img/og.jpg">
+  <meta property="og:url" content="https://balakascup.vercel.app/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsEvent",
+    "name": "Balaka's Cup — Torneio de Futevôlei",
+    "sport": "Futevôlei",
+    "startDate": "2027-03-05",
+    "endDate": "2027-03-07",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {"@type": "Place", "name": "Belém Beach", "address": "Zona Norte, Recife - PE"},
+    "image": "https://balakascup.vercel.app/assets/img/og.jpg",
+    "organizer": {"@type": "Organization", "name": "Balaka's Cup", "url": "https://www.instagram.com/balakascup/"}
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#topo" class="header__logo" aria-label="Balaka's Cup — início">
+        <img src="assets/img/logo-white.png" alt="Balaka's Cup Futevôlei" width="180" height="55">
+      </a>
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <a href="#sobre">O torneio</a>
+        <a href="#inscricao">Inscrição</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#local">Local</a>
+        <a href="#parceiros">Parceiros</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a class="btn btn--orange nav__cta" data-wa href="#">Inscreva-se</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== HERO ====== -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="assets/img/reel-1.jpg">
+          <source src="assets/video/reel-1.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero__stripes" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <p class="tag reveal"><span class="dot"></span> Inscrições abertas</p>
+        <h1 class="hero__title reveal">
+          <span class="sr-only">Balaka's Cup</span>
+          <img src="assets/img/logo-white.png" alt="" class="hero__logo">
+        </h1>
+        <p class="hero__sub reveal">Torneio de futevôlei na <strong>Belém Beach</strong> — a praia no coração da Zona Norte do Recife.</p>
+
+        <div class="hero__info reveal">
+          <div class="info-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm12 8H5v10h14V10Z"/></svg>
+            <span><small>Datas</small>05, 06 e 07 de março</span>
+          </div>
+          <div class="info-pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+            <span><small>Local</small>Belém Beach · Recife</span>
+          </div>
+        </div>
+
+        <div class="countdown reveal" id="countdown" aria-label="Contagem regressiva para o torneio">
+          <div><b data-cd="d">--</b><span>dias</span></div>
+          <div><b data-cd="h">--</b><span>horas</span></div>
+          <div><b data-cd="m">--</b><span>min</span></div>
+          <div><b data-cd="s">--</b><span>seg</span></div>
+        </div>
+
+        <div class="hero__ctas reveal">
+          <a class="btn btn--orange btn--lg" data-wa href="#">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.6 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6 13.3 13.3 0 0 1-5-4.5c-.4-.5-1.1-1.6-1.1-3 0-1.4.7-2.1 1-2.4.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5Z"/></svg>
+            Garantir minha vaga
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#sobre">Conhecer o torneio</a>
+        </div>
+      </div>
+      <a href="#sobre" class="hero__scroll" aria-label="Rolar para baixo"><span></span></a>
+    </section>
+
+    <!-- ====== MARQUEE ====== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Balaka's Cup</span><i></i><span>Futevôlei</span><i></i><span>Belém Beach</span><i></i><span>05 · 06 · 07 de março</span><i></i><span>Recife — PE</span><i></i>
+        <span>Balaka's Cup</span><i></i><span>Futevôlei</span><i></i><span>Belém Beach</span><i></i><span>05 · 06 · 07 de março</span><i></i><span>Recife — PE</span><i></i>
+      </div>
+    </div>
+
+    <!-- ====== SOBRE ====== -->
+    <section class="section sobre" id="sobre">
+      <div class="container sobre__grid">
+        <div class="sobre__text">
+          <p class="kicker reveal">O torneio</p>
+          <h2 class="title reveal">Areia, raça e <em>show</em> de bola.</h2>
+          <p class="reveal">A <strong>Balaka's Cup</strong> é o torneio de futevôlei que reúne atletas, duplas e torcida na Belém Beach. São três dias de jogos, shark attack, pingo e muita vibração na beira da quadra — com troféu, premiação e aquele clima de praia no meio da Zona Norte.</p>
+          <p class="reveal">Tem disputa no masculino, no feminino e no misto, com categorias por nível pra todo mundo entrar na areia na sua medida. Quer saber em qual categoria sua dupla se encaixa? Chama a organização no WhatsApp.</p>
+
+          <ul class="stats reveal">
+            <li><b data-count="3">0</b><span>dias de torneio</span></li>
+            <li><b data-count="1441" data-suffix="+">0</b><span>seguidores no Insta</span></li>
+            <li><b data-count="156" data-suffix="+">0</b><span>posts de muita areia</span></li>
+          </ul>
+        </div>
+        <div class="sobre__media reveal">
+          <figure class="photo photo--tall"><img src="assets/img/acao-3.webp" alt="Atleta da Balaka's Cup acertando um shark attack sobre a rede" loading="lazy"></figure>
+          <figure class="photo photo--small"><img src="assets/img/grito.webp" alt="Atleta comemorando ponto com uniforme laranja da Balaka's" loading="lazy"></figure>
+          <div class="sticker">#VemPraAreia</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== INSCRIÇÃO ====== -->
+    <section class="section inscricao" id="inscricao">
+      <div class="container">
+        <p class="kicker kicker--dark reveal">Como participar</p>
+        <h2 class="title title--dark reveal">Sua dupla na areia em 4 passos</h2>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__n">01</span>
+            <h3>Chama no WhatsApp</h3>
+            <p>Clica no botão e fala direto com a organização da Balaka's Cup.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__n">02</span>
+            <h3>Escolhe a categoria</h3>
+            <p>Masculino, feminino ou misto — e o nível que combina com a sua dupla.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__n">03</span>
+            <h3>Confirma a inscrição</h3>
+            <p>Manda os nomes da dupla, acerta a taxa e garante a vaga.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__n">04</span>
+            <h3>Entra na areia</h3>
+            <p>05, 06 e 07 de março na Belém Beach. É chegar e jogar.</p>
+          </li>
+        </ol>
+
+        <form class="wa-form reveal" id="waForm" autocomplete="on">
+          <div class="wa-form__head">
+            <h3>Monte sua mensagem de inscrição</h3>
+            <p>Preenche aqui e a mensagem já sai prontinha no WhatsApp da organização.</p>
+          </div>
+          <div class="wa-form__grid">
+            <label>Seu nome
+              <input type="text" name="nome" placeholder="Ex.: João Silva" required>
+            </label>
+            <label>Nome do parceiro(a) de dupla
+              <input type="text" name="dupla" placeholder="Ex.: Pedro Souza">
+            </label>
+            <label>Categoria
+              <select name="categoria">
+                <option>Masculino</option>
+                <option>Feminino</option>
+                <option>Misto</option>
+                <option>Ainda não sei</option>
+              </select>
+            </label>
+            <label>Nível
+              <select name="nivel">
+                <option>Iniciante</option>
+                <option>Intermediário</option>
+                <option>Avançado</option>
+                <option>Quero ajuda pra escolher</option>
+              </select>
+            </label>
+          </div>
+          <button class="btn btn--black btn--lg" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
+            Enviar no WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ====== GALERIA ====== -->
+    <section class="section galeria" id="galeria">
+      <div class="container">
+        <div class="galeria__head">
+          <div>
+            <p class="kicker reveal">Galeria</p>
+            <h2 class="title reveal">O que rola na areia</h2>
+          </div>
+          <a class="link-arrow reveal" href="https://www.instagram.com/balakascup/" target="_blank" rel="noopener">Ver tudo no @balakascup →</a>
+        </div>
+
+        <div class="reels reveal">
+          <div class="reel">
+            <video muted loop playsinline preload="none" poster="assets/img/reel-1.jpg" data-lazy-video>
+              <source data-src="assets/video/reel-1.mp4" type="video/mp4">
+            </video>
+            <span class="reel__badge">▶ Reels</span>
+          </div>
+          <div class="reel">
+            <video muted loop playsinline preload="none" poster="assets/img/reel-2.jpg" data-lazy-video>
+              <source data-src="assets/video/reel-2.mp4" type="video/mp4">
+            </video>
+            <span class="reel__badge">▶ Reels</span>
+          </div>
+        </div>
+
+        <div class="masonry">
+          <button class="m-item m-item--tall reveal" data-full="assets/img/acao-1.webp"><img src="assets/img/acao-1.webp" alt="Shark attack sobre a rede da Belém Beach" loading="lazy"></button>
+          <button class="m-item reveal" data-full="assets/img/podio.webp"><img src="assets/img/podio.webp" alt="Pódio da categoria misto com troféus da Balaka's Cup" loading="lazy"></button>
+          <button class="m-item m-item--tall reveal" data-full="assets/img/torcida-1.webp"><img src="assets/img/torcida-1.webp" alt="Atleta no ar com a torcida assistindo" loading="lazy"></button>
+          <button class="m-item reveal" data-full="assets/img/galera.webp"><img src="assets/img/galera.webp" alt="Foto oficial com todos os atletas da Balaka's Cup" loading="lazy"></button>
+          <button class="m-item m-item--tall reveal" data-full="assets/img/acao-2.webp"><img src="assets/img/acao-2.webp" alt="Atletas comemorando ponto na areia" loading="lazy"></button>
+          <button class="m-item m-item--tall reveal" data-full="assets/img/acao-4.webp"><img src="assets/img/acao-4.webp" alt="Atleta dominando a bola de peito perto da rede" loading="lazy"></button>
+          <button class="m-item m-item--tall reveal" data-full="assets/img/vibra.webp"><img src="assets/img/vibra.webp" alt="Atleta vibrando em frente ao painel da Belém Beach" loading="lazy"></button>
+          <button class="m-item m-item--tall reveal" data-full="assets/img/grito.webp"><img src="assets/img/grito.webp" alt="Atleta gritando de emoção após o ponto" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== LOCAL ====== -->
+    <section class="section local" id="local">
+      <div class="container local__grid">
+        <div class="local__text">
+          <p class="kicker reveal">Onde acontece</p>
+          <h2 class="title reveal">Belém Beach</h2>
+          <p class="local__slogan reveal">“A sua praia no coração da Zona Norte do Recife.”</p>
+          <p class="reveal">Arena de esportes de areia com quadras iluminadas, estrutura pra torcida e clima de praia sem sair da cidade. É lá que a Balaka's Cup acontece nos dias <strong>05, 06 e 07 de março</strong>.</p>
+          <div class="local__btns reveal">
+            <a class="btn btn--orange" href="https://www.google.com/maps/search/?api=1&query=Bel%C3%A9m+Beach+Recife" target="_blank" rel="noopener">Abrir no mapa</a>
+            <a class="btn btn--ghost" href="https://www.instagram.com/belembeach/" target="_blank" rel="noopener">@belembeach</a>
+          </div>
+        </div>
+        <div class="local__map reveal">
+          <iframe title="Mapa da Belém Beach, Recife" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Bel%C3%A9m%20Beach%20Recife&z=15&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== PARCEIROS ====== -->
+    <section class="section parceiros" id="parceiros">
+      <div class="container">
+        <p class="kicker reveal">Quem fortalece</p>
+        <h2 class="title reveal">Parceiros da Balaka's Cup</h2>
+        <p class="parceiros__lead reveal">Marcas que acreditam no futevôlei e ajudam a fazer o torneio acontecer. Valoriza quem apoia o esporte!</p>
+
+        <a class="krow reveal" href="https://krowmobile.shop" target="_blank" rel="noopener">
+          <div class="krow__img">
+            <img src="https://krowmobile.shop/rex/rex-rosto-krow.webp" alt="Rex, mascote da Krow Mobile" loading="lazy" onerror="this.parentElement.classList.add('krow__img--fallback');this.remove()">
+          </div>
+          <div class="krow__body">
+            <span class="krow__label">Parceiro oficial</span>
+            <h3>Krow Mobile</h3>
+            <p>Curadoria de achadinhos e ofertas da Shopee e do Mercado Livre, com comunidade no WhatsApp e parceiros locais do Recife. O Rex garimpa, você economiza.</p>
+            <span class="krow__links"><span>krowmobile.shop</span><span>@krowmobile_</span></span>
+          </div>
+          <span class="krow__arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <div class="partners" id="partners"></div>
+
+        <div class="seja-parceiro reveal">
+          <div>
+            <h3>Quer ver sua marca na areia?</h3>
+            <p>Banner na arena, logo no uniforme dos atletas e presença nas redes do torneio.</p>
+          </div>
+          <a class="btn btn--black" data-wa="parceiro" href="#">Quero ser parceiro</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== FAQ ====== -->
+    <section class="section faq" id="duvidas">
+      <div class="container faq__wrap">
+        <div>
+          <p class="kicker reveal">Dúvidas</p>
+          <h2 class="title reveal">Perguntas frequentes</h2>
+          <p class="reveal faq__aside">Não achou o que procurava? Fala com a gente no WhatsApp que a organização responde.</p>
+          <a class="btn btn--orange reveal" data-wa="duvida" href="#">Tirar dúvida no WhatsApp</a>
+        </div>
+        <div class="faq__list">
+          <details class="reveal">
+            <summary>Quando e onde é o torneio?</summary>
+            <p>Nos dias 05, 06 e 07 de março, na Belém Beach, arena de esportes de areia na Zona Norte do Recife.</p>
+          </details>
+          <details class="reveal">
+            <summary>Como faço minha inscrição?</summary>
+            <p>Toda inscrição é feita pelo WhatsApp da organização. Use o formulário desta página e a mensagem já vai pronta com o nome da dupla e a categoria.</p>
+          </details>
+          <details class="reveal">
+            <summary>Quais são as categorias?</summary>
+            <p>O torneio tem disputas no masculino, no feminino e no misto, divididas por nível. As categorias e vagas de cada edição são confirmadas pela organização no WhatsApp.</p>
+          </details>
+          <details class="reveal">
+            <summary>Preciso ter dupla pra me inscrever?</summary>
+            <p>O ideal é já chegar com a dupla fechada. Se ainda não tiver, chama a organização que ela te orienta.</p>
+          </details>
+          <details class="reveal">
+            <summary>Tem premiação?</summary>
+            <p>Sim! Os melhores de cada categoria levam troféu da Balaka's Cup, além dos brindes dos parceiros.</p>
+          </details>
+          <details class="reveal">
+            <summary>Posso ir só pra assistir?</summary>
+            <p>Claro. A torcida faz parte do show — chega na Belém Beach e vem vibrar na beira da quadra.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CTA FINAL ====== -->
+    <section class="cta-final">
+      <div class="container cta-final__inner">
+        <img src="assets/img/logo-black.png" alt="Balaka's Cup" class="cta-final__logo" loading="lazy">
+        <h2>Vagas limitadas. Bora pra areia?</h2>
+        <a class="btn btn--black btn--lg" data-wa href="#">Garantir minha vaga</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <img src="assets/img/logo-white.png" alt="Balaka's Cup" class="footer__logo" loading="lazy">
+        <p>Torneio de futevôlei · Belém Beach · Recife — PE</p>
+      </div>
+      <div class="footer__links" id="bioLinks">
+        <a data-wa href="#">WhatsApp · (81) 98840-5357</a>
+        <a href="https://www.instagram.com/balakascup/" target="_blank" rel="noopener">Instagram · @balakascup</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="ano"></span> Balaka's Cup. Todos os direitos reservados.</span>
+      <span>Site por <a href="https://www.instagram.com/riquelme.dev/" target="_blank" rel="noopener">@riquelme.dev</a> · Em parceria <a href="https://www.instagram.com/krowmobile_/" target="_blank" rel="noopener">@krowmobile_</a></span>
+    </div>
+  </footer>
+
+  <a class="wa-float" data-wa href="#" aria-label="Falar com a Balaka's Cup no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.6 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6 13.3 13.3 0 0 1-5-4.5c-.4-.5-1.1-1.6-1.1-3 0-1.4.7-2.1 1-2.4.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.5Z"/></svg>
+  </a>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" aria-label="Fechar">×</button>
+    <img alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
